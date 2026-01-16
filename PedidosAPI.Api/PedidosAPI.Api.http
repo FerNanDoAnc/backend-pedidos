@@ -1,0 +1,6 @@
+@PedidosAPI.Api_HostAddress = http://localhost:5105
+
+GET {{PedidosAPI.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
